@@ -1,1 +1,2 @@
-Welcome to the woodnsword.github.io wiki!
+Welcome to the WooDNSword wiki!
+
