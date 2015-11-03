@@ -1,6 +1,6 @@
 ## Welcome to the WooDNSword wiki!
 
-WooDNSword (WDNS) is a free, floating domain name system.
+*WooDNSword* (WDNS) is a free, floating domain name system.
 
 The WDNS stack consists of:
 
