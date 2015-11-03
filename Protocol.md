@@ -11,3 +11,5 @@ The protocol should:
   - communication between registrar and client
 - be general enough to apply to third party software using the protocol
 - be easy to understand 😊
+
+*Note: This section (Requirements) should not be removed at any time.*
