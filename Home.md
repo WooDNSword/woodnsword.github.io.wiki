@@ -2,7 +2,9 @@
 
 WooDNSword (WDNS) is a free, floating domain name system.
 
-The WDNS stack consists of [a centralized registrar](https://github.com/WooDNSword/woodnsword-registrar), [a user-hosted registrant](https://github.com/WooDNSword/woodnsword-registrant), and various resolver clients, all using an open protocol.
+The WDNS stack consists of:
+- [A centralized registrar](https://github.com/WooDNSword/woodnsword-registrar)- [A user-hosted registrant](https://github.com/WooDNSword/woodnsword-registrant)
+- Various resolver clients, all using an open protocol.
 
 In contrast to traditional domain name systems, which are essentially composed entirely of decentralized registrars, requiring you to go through a time-consuming application and approval process for registering domain names, as well as user-facing resolver clients, WDNS' registrar is fully centralized, while still being optimized for decentralization through auxiliary means such as resource sharing, its registrant allows instantaneous domain name registration, and its clients experience no change, as the resolver clients are functionally equivalent.
 
