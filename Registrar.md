@@ -1,5 +1,3 @@
-[WooDNSword Registrar](https://github.com/WooDNSword/woodnsword-registrar) is a program that uses the WDNS protocol, administrating and facilitating a network of WDNS registrants and resolvers. A WDNS registrar is effectively the "center" of a WDNS network.
-
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
@@ -13,6 +11,8 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Overview
+
+[WooDNSword Registrar](https://github.com/WooDNSword/woodnsword-registrar) is a program that uses the WDNS protocol, administrating and facilitating a network of WDNS registrants and resolvers. A WDNS registrar is effectively the "center" of a WDNS network.
 
 ## Role
 
