@@ -3,6 +3,11 @@
 **Table of Contents**
 
 - [Overview](#overview)
+  - [Wiki contribution guidelines](#wiki-contribution-guidelines)
+    - [Commit / update messages](#commit--update-messages)
+    - [Formatting](#formatting)
+    - [Generating a Table of Contents](#generating-a-table-of-contents)
+  - [Code contribution guidelines](#code-contribution-guidelines)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
