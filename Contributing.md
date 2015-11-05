@@ -8,6 +8,9 @@
     - [Formatting](#formatting)
     - [Generating a Table of Contents](#generating-a-table-of-contents)
   - [Code contribution guidelines](#code-contribution-guidelines)
+- [What needs to be done?](#what-needs-to-be-done)
+  - [Wiki](#wiki)
+  - [Software](#software)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -46,3 +49,9 @@ To install the aforementioned tool, you must have `npm` installed and run the fo
 ## Code contribution guidelines
 
 Each repository *should* contain a `doc/CONTRIBUTING.md` file, with contribution guidelines listed therein. If a repository does not contain such a file, we would greatly appreciate if you submitted a GitHub Issue on that repository to let us know!
+
+# What needs to be done?
+
+## Wiki
+
+## Software
