@@ -8,4 +8,28 @@
 
 # Overview
 
-This page is currently under construction. Come back soon!
+## Wiki contribution guidelines
+
+### Formatting
+
+- Use spaces, not tabs.
+- There is no column limit for a line, so do not hard-wrap them.
+  - Soft-wrap if you can't bear to look at long lines.
+- Indents:
+  - Lists: 2 spaces.
+  - Block quotes: 4 spaces.
+- If you're not sure how to format something, try to follow the overarching style of the rest of the wiki.
+
+### Generating a Table of Contents
+
+When adding, modifying, or removing headers within a wiki page, ensure that you either update the table of contents manually or (preferably) using the `coryfklein/doctoc` command-line tool to reflect the changes in document structure.
+
+To install the aforementioned tool, you must have `npm` installed and run the following command:
+
+    ```
+    npm install -g coryfklein/doctoc
+    ```
+
+## Code contribution guidelines
+
+Each repository *should* contain a `doc/CONTRIBUTING.md` file, with contribution guidelines listed therein. If a repository does not contain such a file, we would greatly appreciate if you submitted a GitHub Issue on that repository to let us know!
