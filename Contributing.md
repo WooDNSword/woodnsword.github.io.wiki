@@ -10,6 +10,14 @@
 
 ## Wiki contribution guidelines
 
+### Commit / update messages
+
+Be sure to make commit / update messages that are:
+
+- Short
+- Meaningful
+- Easy to understand
+
 ### Formatting
 
 - Use spaces, not tabs.
