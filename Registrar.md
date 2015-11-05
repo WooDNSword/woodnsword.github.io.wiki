@@ -15,3 +15,11 @@ WDNS Registrar provides the ability to:
 - Handle domain reservation renewals (with registrants)
 - Handle domain reservation cancellations (with registrants)
 - Fulfill resolve requests (with resolvers)
+
+# Implementation
+
+## Tools
+
+### Language
+
+We use [Go](https://golang.org) for the WooDNSword Registrar, in order to make development easier when scaled up to many collaborators, and to efficiently handle business logic and network scaling.
