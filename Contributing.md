@@ -48,7 +48,7 @@ To install the aforementioned tool, you must have `npm` installed and run the fo
 
 ## Code contribution guidelines
 
-Each repository *should* contain a `doc/CONTRIBUTING.md` file, with contribution guidelines listed therein. If a repository does not contain such a file, we would greatly appreciate if you submitted a GitHub Issue on that repository to let us know!
+Each repository's wiki *should* contain a `Contributing` page, with contribution guidelines listed therein. If a repository does not contain such a file, we would greatly appreciate if you submitted a GitHub Issue on that repository to let us know!
 
 # What needs to be done?
 
