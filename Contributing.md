@@ -52,6 +52,6 @@ Each repository's wiki *should* contain a `Contributing` page, with contribution
 
 # What needs to be done?
 
-## Wiki
+## Wikis
 
 ## Software
