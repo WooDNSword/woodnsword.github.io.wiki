@@ -54,4 +54,11 @@ Each repository's wiki *should* contain a `Contributing` page, with contribution
 
 ## Wikis
 
+- Document newly determined testing conventions
+
 ## Software
+
+### Testing
+
+- Determine a set of testing conventions (testing file naming schemes, etc)
+- Write tests for currently existing code
