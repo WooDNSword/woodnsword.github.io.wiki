@@ -5,6 +5,10 @@
 - [Overview](#overview)
 	- [Current status](#current-status)
 	- [Requirements](#requirements)
+- [Specification](#specification)
+	- [Commands](#commands)
+		- [Registrant protocol](#registrant-protocol)
+		- [Resolver protocol](#resolver-protocol)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -27,3 +31,33 @@ The protocol should:
 - be easy to understand 😊
 
 *Note: This section (Requirements) should not be removed at any time.*
+
+# Specification
+
+## Commands
+
+In the following command descriptions, the fields with arrows pertain to which
+program is sending and which program is receiving messages containing the
+command, as follows (Registrants and resolvers both fall under the category of
+`Client`):
+
+- `Client --> Registrar`
+	- The message is sent from a client to a registrar.
+- `Client <-- Registrar`
+	- The message is sent from a registrar to a client.
+- `Client <-> Registrar`
+	- The message is sent bi-directionally, either from the client or registrar,
+	  to the complementary program.
+
+### Registrant protocol
+
+- `PING`
+	- `Client <-- Registrar`
+	- Tests the presence of a connection. After receiving this message from a
+	  registrar, the client should respond with a `PONG` message.
+- `PONG`
+	- `Client --> Registrar`
+	- Responds to a `PING` request in order to let the registrar know that the
+	  connection is still valid.
+
+### Resolver protocol
