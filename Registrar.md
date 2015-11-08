@@ -12,7 +12,10 @@
 
 # Overview
 
-[WooDNSword Registrar](https://github.com/WooDNSword/woodnsword-registrar) is a program that uses the WDNS protocol, administrating and facilitating a network of WDNS registrants and resolvers. A WDNS registrar is effectively the "center" of a WDNS network.
+[WooDNSword Registrar](https://github.com/WooDNSword/woodnsword-registrar) is a
+program that uses the WDNS protocol, administrating and facilitating a network
+of WDNS registrants and resolvers. A WDNS registrar is effectively the "center"
+of a WDNS network.
 
 ## Role
 
@@ -34,4 +37,6 @@ WDNS Registrar provides the ability to:
 
 ### Language
 
-We use [Go](https://golang.org) for the WooDNSword Registrar, in order to make development easier when scaled up to many collaborators, and to efficiently handle business logic and network scaling.
+We use [Go](https://golang.org) for the WooDNSword Registrar, in order to make
+development easier when scaled up to many collaborators, and to efficiently
+handle business logic and network scaling.

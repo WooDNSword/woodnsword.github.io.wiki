@@ -9,7 +9,9 @@
 
 # Overview
 
-[WooDNSword Registrant](https://github.com/WooDNSword/woodnsword-registrant) is a program that, using the WDNS protocol, allows its user to register and manage domain names with any WDNS registrar.
+[WooDNSword Registrant](https://github.com/WooDNSword/woodnsword-registrant) is
+a program that, using the WDNS protocol, allows its user to register and manage
+domain names with any WDNS registrar.
 
 ## Role
 
