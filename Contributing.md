@@ -38,7 +38,7 @@ Be sure to make commit / update messages that are:
 
 ### Generating a Table of Contents
 
-When adding, modifying, or removing headers within a wiki page, ensure that you either update the table of contents manually or (preferably) using the `coryfklein/doctoc` command-line tool to reflect the changes in document structure.
+When adding, modifying, or removing headers within a wiki page, ensure that you either update the table of contents manually or (preferably) using the `xnil/doctoc` command-line tool to reflect the changes in document structure.
 
 To install the aforementioned tool, you must have `npm` installed and run the following command:
 
