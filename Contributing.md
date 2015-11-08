@@ -9,8 +9,9 @@
     - [Generating a Table of Contents](#generating-a-table-of-contents)
   - [Code contribution guidelines](#code-contribution-guidelines)
 - [What needs to be done?](#what-needs-to-be-done)
-  - [Wiki](#wiki)
+  - [Wikis](#wikis)
   - [Software](#software)
+    - [Testing](#testing)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
