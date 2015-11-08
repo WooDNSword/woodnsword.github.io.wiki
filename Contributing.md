@@ -3,15 +3,15 @@
 **Table of Contents**
 
 - [Overview](#overview)
-  - [Wiki contribution guidelines](#wiki-contribution-guidelines)
-    - [Commit / update messages](#commit--update-messages)
-    - [Formatting](#formatting)
-    - [Generating a Table of Contents](#generating-a-table-of-contents)
-  - [Code contribution guidelines](#code-contribution-guidelines)
+	- [Wiki contribution guidelines](#wiki-contribution-guidelines)
+		- [Commit / update messages](#commit--update-messages)
+		- [Formatting](#formatting)
+		- [Generating a Table of Contents](#generating-a-table-of-contents)
+	- [Code contribution guidelines](#code-contribution-guidelines)
 - [What needs to be done?](#what-needs-to-be-done)
-  - [Wikis](#wikis)
-  - [Software](#software)
-    - [Testing](#testing)
+	- [Wikis](#wikis)
+	- [Software](#software)
+		- [Testing](#testing)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -29,12 +29,11 @@ Be sure to make commit / update messages that are:
 
 ### Formatting
 
-- Use spaces, not tabs.
+- Use tabs, not spaces.
 - There is no column limit for a line, so do not hard-wrap them.
-  - Soft-wrap if you can't bear to look at long lines.
+	- Soft-wrap if you can't bear to look at long lines.
 - Indents:
-  - Lists: 2 spaces.
-  - Block quotes: 4 spaces.
+	- 1 hard tab (`\t`)
 - If you're not sure how to format something, try to follow the overarching style of the rest of the wiki.
 
 ### Generating a Table of Contents
@@ -43,9 +42,9 @@ When adding, modifying, or removing headers within a wiki page, ensure that you 
 
 To install the aforementioned tool, you must have `npm` installed and run the following command:
 
-    ```
-    npm install -g coryfklein/doctoc
-    ```
+	```
+	npm install -g xnil/doctoc
+	```
 
 ## Code contribution guidelines
 
