@@ -3,8 +3,8 @@
 **Table of Contents**
 
 - [Naming/placement conventions](#namingplacement-conventions)
-  - [File names](#file-names)
-  - [Package names](#package-names)
+	- [File names](#file-names)
+	- [Package names](#package-names)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

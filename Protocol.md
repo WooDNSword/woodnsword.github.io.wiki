@@ -3,8 +3,8 @@
 **Table of Contents**
 
 - [Overview](#overview)
-  - [Current status](#current-status)
-  - [Requirements](#requirements)
+	- [Current status](#current-status)
+	- [Requirements](#requirements)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -19,8 +19,8 @@ The WDNS protocol is currently in development, so this page is subject to heavy 
 The protocol should:
 
 - place into formal specification:
-  - communication between registrar and registrant
-  - communication between registrar and client
+	- communication between registrar and registrant
+	- communication between registrar and client
 - be general enough to apply to third party software using the protocol
 - be easy to understand 😊
 
