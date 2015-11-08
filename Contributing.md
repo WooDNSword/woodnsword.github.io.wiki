@@ -8,6 +8,8 @@
 		- [Formatting](#formatting)
 		- [Generating a Table of Contents](#generating-a-table-of-contents)
 	- [Code contribution guidelines](#code-contribution-guidelines)
+		- [Comments](#comments)
+		- [Formatting](#formatting-1)
 - [What needs to be done?](#what-needs-to-be-done)
 	- [Wikis](#wikis)
 	- [Software](#software)
@@ -59,6 +61,21 @@ Each repository's wiki *should* contain a `Contributing` page, with contribution
 guidelines listed therein. If a repository does not contain such a file, we
 would greatly appreciate if you submitted a GitHub Issue on that repository to
 let us know!
+
+The guidelines on this page apply to all repositories.
+
+### Comments
+
+All code should be thoroughly commented.
+
+- Markdown is permitted in comments.
+- One to three line comments should be line comments (`// Foo`).
+- Four or more line comments should be block comments (`/* Foo */`) if supported
+  in the language you're using.
+
+### Formatting
+
+- Use tabs, not spaces.
 
 # What needs to be done?
 
