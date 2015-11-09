@@ -74,3 +74,9 @@ omitted.
 	  on the length of `<code>`.
 
 ### Resolver protocol
+
+- `STATUS <code>`
+	- `Client <-> Registrar`
+	- Sends a status code in response to a request. `<code>` must be some
+	  uppercase hexadecimal value, such as `17FA3D4`. There are no restrictions
+	  on the length of `<code>`.
