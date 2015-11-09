@@ -59,6 +59,9 @@ omitted.
 
 ### Registrant protocol
 
+- `CLAIM <domain>`
+	- `Client --> Registrar`
+	- *TODO: Add a description*
 - `PING`
 	- `Client <-- Registrar`
 	- Tests the presence of a connection. After receiving this message from a
