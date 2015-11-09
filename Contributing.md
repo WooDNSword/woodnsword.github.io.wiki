@@ -43,6 +43,7 @@ Be sure to make commit / update messages that are:
 	  quite follow the rule.
 - Indents:
 	- 1 hard tab (`\t`)
+- `TODO` notices should adhere to the following format: `*TODO: <message>*`
 - If you're not sure how to format something, try to follow the overarching
   style of the rest of the wiki.
 
