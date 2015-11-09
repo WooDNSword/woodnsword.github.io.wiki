@@ -64,7 +64,9 @@ omitted.
 	- *TODO: Add a description*
 - `DISCONNECT`
 	- `Client --> Registrar`
-	- *TODO: Add a description*
+	- Requests that the registrar close the connection. This lets the registrar
+	  know that the disconnection was intentional and should always be sent
+	  before disconnecting.
 - `PING`
 	- `Client <-- Registrar`
 	- Tests the presence of a connection. After receiving this message from a
