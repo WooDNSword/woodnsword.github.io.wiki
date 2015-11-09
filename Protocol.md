@@ -88,6 +88,9 @@ omitted.
 
 ### Resolver protocol
 
+- `QUERY <domain> [field [field2 [...]]]`
+	- `Client --> Registrar`
+	- *TODO: Add a description*
 - `STATUS <code>`
 	- `Client <-> Registrar`
 	- Sends a status code in response to a request. `<code>` must be some
