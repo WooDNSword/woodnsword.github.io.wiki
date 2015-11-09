@@ -49,6 +49,14 @@ command, as follows (Registrants and resolvers both fall under the category of
 	- The message is sent bi-directionally, either from the client or registrar,
 	  to the complementary program.
 
+Some commands have parameters in order to allow programs to send descriptive
+messages to one another. For instance, there may be a command `FOO` which has
+one mandatory parameter, `id`, and one optional parameter, `something`. This
+command will be listed as `FOO <id> [something]`, where the angle brackets
+enclosing `<id>` denote that the parameter is mandatory, and the square brackets
+enclosing `[something]` denote that the parameter is optional, or may be
+omitted.
+
 ### Registrant protocol
 
 - `PING`
@@ -59,5 +67,10 @@ command, as follows (Registrants and resolvers both fall under the category of
 	- `Client --> Registrar`
 	- Responds to a `PING` request in order to let the registrar know that the
 	  connection is still valid.
+- `STATUS <code>`
+	- `Client <-> Registrar`
+	- Sends a status code in response to a request. `<code>` must be some
+	  uppercase hexadecimal value, such as `17FA3D4`. There are no restrictions
+	  on the length of `<code>`.
 
 ### Resolver protocol
