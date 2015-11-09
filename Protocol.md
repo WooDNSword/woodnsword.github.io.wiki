@@ -62,6 +62,9 @@ omitted.
 - `CLAIM <domain>`
 	- `Client --> Registrar`
 	- *TODO: Add a description*
+- `DISCONNECT`
+	- `Client --> Registrar`
+	- *TODO: Add a description*
 - `PING`
 	- `Client <-- Registrar`
 	- Tests the presence of a connection. After receiving this message from a
