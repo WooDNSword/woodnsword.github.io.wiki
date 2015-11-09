@@ -19,6 +19,10 @@
 
 # Overview
 
+If you make a contribution to a repository, feel free to add your name to the
+respective copyright notices in LICENSE files in order to receive recognition
+in case the repository is ever distributed without the `.git/` directory.
+
 ## Wiki contribution guidelines
 
 ### Commit / update messages
