@@ -70,6 +70,9 @@ omitted.
 	- `Client --> Registrar`
 	- Responds to a `PING` request in order to let the registrar know that the
 	  connection is still valid.
+- `RELEASE <domain>`
+	- `Client --> Registrar`
+	- *TODO: Add a description*
 - `STATUS <code>`
 	- `Client <-> Registrar`
 	- Sends a status code in response to a request. `<code>` must be some
