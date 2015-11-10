@@ -81,7 +81,9 @@ omitted.
 	  connection is still valid.
 - `RELEASE <domain>`
 	- `Client --> Registrar`
-	- *TODO: Add a description*
+	- If the domain specified by `<domain>` is claimed by the registrar sending
+	  this message, releases (deletes) that claim. Otherwise, the registrar will
+	  send a `STATUS` message in response.
 - `STATUS <code>`
 	- `Client <-> Registrar`
 	- Sends a status code in response to a request. `<code>` must be some
