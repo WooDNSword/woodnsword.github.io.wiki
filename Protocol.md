@@ -63,7 +63,9 @@ omitted.
 
 - `CLAIM <domain>`
 	- `Client --> Registrar`
-	- *TODO: Add a description*
+	- Attempts to claim the domain specified by `<domain>`. If it is available,
+	  `<domain>` is entered into the registrar's registry, associated with the
+	  client.
 - `DISCONNECT`
 	- `Client --> Registrar`
 	- Requests that the registrar close the connection. This lets the registrar
