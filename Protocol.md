@@ -90,16 +90,18 @@ omitted.
 
 ### Resolver protocol
 
+- `FIELD <field> [content]`
+	- `Client <-- Registrar`
+	- *TODO: Add a description*
 - `QUERY <domain> [field [field [...]]]`
 	- `Client --> Registrar`
 	- Queries the registrar to search within its registry for the domain
 	  `<domain>`. If the domain cannot be found, a `STATUS` response will be
 	  sent by the registrar. Otherwise, if any `[field]` parameters are
 	  supplied, the registrar searches within the registry entry for the field
-	  `[field]` for each supplied parameter. If the field cannot be found within
-	  the registry entry, the registrar responds with a `STATUS` message and
-	  continues on to the next parameter. Otherwise, the information contained
-	  within the field is sent back in the form of a `MESSAGE` message.
+	  `[field]` for each supplied parameter. The registrar responds with a
+	  `FIELD` message. If no `[field]` parameter is supplied, `Address` is
+	  implied.
 - `STATUS <code>`
 	- `Client <-> Registrar`
 	- Sends a status code in response to a request. `<code>` must be some
