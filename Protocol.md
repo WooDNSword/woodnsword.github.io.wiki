@@ -71,6 +71,10 @@ omitted.
 	- Requests that the registrar close the connection. This lets the registrar
 	  know that the disconnection was intentional and should always be sent
 	  before disconnecting.
+- `IDENT registrant`
+	- `Client --> Registrar`
+	- Identifies the client to the registrar as a registrant. This command must
+	  be issued immediately following connection.
 - `PING`
 	- `Client <-- Registrar`
 	- Tests the presence of a connection. After receiving this message from a
@@ -95,6 +99,10 @@ omitted.
 - `FIELD <field> [content]`
 	- `Client <-- Registrar`
 	- *TODO: Add a description*
+- `IDENT resolver`
+	- `Client --> Registrar`
+	- Identifies the client to the registrar as a resolver. This command must be
+	  issued immediately following connection.
 - `QUERY <domain> [field [field [...]]]`
 	- `Client --> Registrar`
 	- Queries the registrar to search within its registry for the domain
