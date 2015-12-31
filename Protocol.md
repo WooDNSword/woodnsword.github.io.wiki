@@ -122,42 +122,42 @@ omitted.
 
 All status codes consist of an arbitrary quantity of hexadecimal characters.
 
-- Success messages (XXXX)
+- Success messages (`XXXX`)
 	- Registrar -> Registrant
-		- 1000
+		- `1000`
 	- Registrar -> Resolver
-		- 2000
+		- `2000`
 	- Registrant -> Registrar
-		- 3000
+		- `3000`
 	- Resolver -> Registrar
-		- 4000
+		- `4000`
 	- Registrar -> Unidentified client
-		- 5000
+		- `5000`
 	- Unidentified client -> Registrar
-		- 6000
-- Error messages (XXXXX)
+		- `6000`
+- Error messages (`XXXXX`)
 	- Registrar -> Registrant
-		- 1XXXX
+		- `1XXXX`
 	- Registrar -> Resolver
-		- 2XXXX
+		- `2XXXX`
 	- Registrant -> Registrar
-		- 3XXXX
+		- `3XXXX`
 	- Resolver -> Registrar
-		- 4XXXX
+		- `4XXXX`
 	- Registrar -> Unidentified client
-		- 5XXXX
+		- `5XXXX`
 	- Unidentified client -> Registrar
-		- 6XXXX
-	- IDENT errors (X000X)
+		- `6XXXX`
+	- IDENT errors (`X000X`)
 		- Undefined error
-			- X0000
+			- `X0000`
 		- Not accepting new registrants
-			- 10001
+			- `10001`
 		- Registrar closed to resolvers
-			- 20001
+			- `20001`
 		- Client not permitted to identify as a registrant (black- or
 		  white-listed)
-			- 10002
+			- `10002`
 		- Client not permitted to identify as a resolver (black- or
 		  white-listed)
-			- 20002
+			- `20002`
