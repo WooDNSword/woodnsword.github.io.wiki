@@ -117,3 +117,47 @@ omitted.
 	- Sends a status code in response to a request. `<code>` must be some
 	  uppercase hexadecimal value, such as `17FA3D4`. There are no restrictions
 	  on the length of `<code>`.
+
+## STATUS codes
+
+All status codes consist of an arbitrary quantity of hexadecimal characters.
+
+- Success messages (XXXX)
+	- Registrar -> Registrant
+		- 1000
+	- Registrar -> Resolver
+		- 2000
+	- Registrant -> Registrar
+		- 3000
+	- Resolver -> Registrar
+		- 4000
+	- Registrar -> Unidentified client
+		- 5000
+	- Unidentified client -> Registrar
+		- 6000
+- Error messages (XXXXX)
+	- Registrar -> Registrant
+		- 1XXXX
+	- Registrar -> Resolver
+		- 2XXXX
+	- Registrant -> Registrar
+		- 3XXXX
+	- Resolver -> Registrar
+		- 4XXXX
+	- Registrar -> Unidentified client
+		- 5XXXX
+	- Unidentified client -> Registrar
+		- 6XXXX
+	- IDENT errors (X000X)
+		- Undefined error
+			- X0000
+		- Not accepting new registrants
+			- 10001
+		- Registrar closed to resolvers
+			- 20001
+		- Client not permitted to identify as a registrant (black- or
+		  white-listed)
+			- 10002
+		- Client not permitted to identify as a resolver (black- or
+		  white-listed)
+			- 20002
