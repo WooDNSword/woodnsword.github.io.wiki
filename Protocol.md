@@ -6,6 +6,7 @@
 	- [Current status](#current-status)
 	- [Requirements](#requirements)
 - [Specification](#specification)
+	- [Message format](#message-format)
 	- [Commands](#commands)
 		- [Registrant protocol](#registrant-protocol)
 		- [Resolver protocol](#resolver-protocol)
@@ -36,6 +37,22 @@ The protocol should:
 *Note: This section (Requirements) should not be removed at any time.*
 
 # Specification
+
+## Message format
+
+All messages are UTF-8-encoded JSON messages, which adhere to the following
+format:
+
+```
+{
+	"type": string,
+	"content": []string
+}
+```
+
+*Note: This format will be changed in the future, but it will be specified in
+the form of a struct type somewhere within the codebase with accompanying
+documentation.*
 
 ## Commands
 
