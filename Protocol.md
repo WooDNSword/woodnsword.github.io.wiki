@@ -9,6 +9,7 @@
 	- [Commands](#commands)
 		- [Registrant protocol](#registrant-protocol)
 		- [Resolver protocol](#resolver-protocol)
+	- [STATUS codes](#status-codes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
