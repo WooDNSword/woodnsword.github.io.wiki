@@ -29,7 +29,7 @@ The protocol should:
 
 - place into formal specification:
 	- communication between registrar and registrant
-	- communication between registrar and client
+	- communication between registrar and resolver
 - be general enough to apply to third party software using the protocol
 - be easy to understand 😊
 
