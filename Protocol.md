@@ -116,7 +116,8 @@ omitted.
 
 - `FIELD <field> [content]`
 	- `Client <-- Registrar`
-	- *TODO: Add a description*
+	- Supplies the contents of a field within the registry entry previously
+	  queried by the resolver with a `QUERY` command.
 - `IDENT resolver`
 	- `Client --> Registrar`
 	- Identifies the client to the registrar as a resolver. This command must be
