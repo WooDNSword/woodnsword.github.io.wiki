@@ -180,3 +180,5 @@ All status codes consist of an arbitrary quantity of hexadecimal characters.
 		- Client not permitted to identify as a resolver (black- or
 		  white-listed)
 			- `20002`
+		- Client type supplied is invalid
+			- `50001`
