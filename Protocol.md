@@ -47,7 +47,7 @@ format:
 {
 	"type": string,
 	"content": []string
-}\n
+}
 ```
 
 *Note: This format will be changed in the future, but it will be specified in
