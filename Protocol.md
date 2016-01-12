@@ -47,17 +47,13 @@ format:
 12345
 {
 	"type": string,
-	"content": []string
+	"content": [string]
 }
 ```
 
 The `12345` preceding the JSON content is a numeric value detailing how many
 bytes the JSON content consumes, and is not delimited from the `{` character by
 any padding, so the message start would look like `12345{`.
-
-*Note: This format will be changed in the future, but it will be specified in
-the form of a struct type somewhere within the codebase with accompanying
-documentation.*
 
 ## Commands
 
@@ -81,6 +77,9 @@ command will be listed as `FOO <id> [something]`, where the angle brackets
 enclosing `<id>` denote that the parameter is mandatory, and the square brackets
 enclosing `[something]` denote that the parameter is optional, or may be
 omitted.
+
+*TODO: Change the specification of these commands to adhere to the message
+format specification.*
 
 ### Registrant protocol
 

@@ -74,9 +74,6 @@ The guidelines on this page apply to all repositories.
 All code should be thoroughly commented.
 
 - Markdown is permitted in comments.
-- One to three line comments should be line comments (`// Foo`).
-- Four or more line comments should be block comments (`/* Foo */`) if supported
-  in the language you're using.
 - `TODO` comments should follow the format `TODO: <message>`. This way, anyone
   who clones the repository can search for all `TODO` comments with the
   command `grep -r TODO: .`.
