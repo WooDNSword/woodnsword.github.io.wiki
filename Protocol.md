@@ -44,11 +44,16 @@ All messages are UTF-8-encoded JSON messages, which adhere to the following
 format:
 
 ```
+12345
 {
 	"type": string,
 	"content": []string
 }
 ```
+
+The `12345` preceding the JSON content is a numeric value detailing how many
+bytes the JSON content consumes, and is not delimited from the `{` character by
+any padding, so the message start would look like `12345{`.
 
 *Note: This format will be changed in the future, but it will be specified in
 the form of a struct type somewhere within the codebase with accompanying
