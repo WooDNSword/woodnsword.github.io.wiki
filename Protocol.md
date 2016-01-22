@@ -186,3 +186,8 @@ All status codes consist of an arbitrary quantity of hexadecimal characters.
 			- `20002`
 		- Client type supplied is invalid
 			- `50001`
+	- Miscellaneous errors (`XFXXX`)
+		- Undefined error
+			- `XF000`
+		- Message not recognized
+			- `XF001`
