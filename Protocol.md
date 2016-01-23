@@ -145,8 +145,8 @@ format specification.*
 
 All status codes consist of an arbitrary quantity of hexadecimal characters.
 
-* TODO: Restructure these codes' definition format to work better with the
-'status' module in the codebase. *
+*TODO: Restructure these codes' definition format to work better with the
+'status' module in the codebase.*
 
 - Success messages (`XXXX`)
 	- Registrar -> Registrant
