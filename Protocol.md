@@ -145,8 +145,8 @@ format specification.*
 
 All status codes consist of an arbitrary quantity of hexadecimal characters.
 
-* TODO: Redefine these codes to work better with the 'status' module in the
-codebase. *
+* TODO: Restructure these codes' definition format to work better with the
+'status' module in the codebase. *
 
 - Success messages (`XXXX`)
 	- Registrar -> Registrant
@@ -188,7 +188,7 @@ codebase. *
 		  white-listed)
 			- `20002`
 		- Client type supplied is invalid
-			- `50001`
+			- `50003`
 	- Miscellaneous errors (`XFXXX`)
 		- Undefined error
 			- `XF000`
